@@ -1,0 +1,5 @@
+{
+  "name": "Shree Sai Food Bloggers",
+  "description": "A professional food ordering website for Shree Sai Food Bloggers.",
+  "requestFramePermissions": ["geolocation"]
+}
